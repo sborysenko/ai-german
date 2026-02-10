@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Chapter - German Tutor AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>German Tutor AI</h1>
+            <p class="subtitle" id="bookTitle">Select a chapter to begin</p>
+        </header>
+
+        <main>
+            <div id="chapterList" class="chapter-grid">
+                <!-- Chapters will be rendered here -->
+            </div>
+
+            <div id="loading" class="progress-container">
+                <div class="spinner"></div>
+                <p>Loading chapters...</p>
+            </div>
+
+            <div id="error" class="error-message" hidden></div>
+
+            <div class="actions">
+                <a href="index.html" class="btn btn-secondary">Upload Another Book</a>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/chapters.js"></script>
+</body>
+</html>

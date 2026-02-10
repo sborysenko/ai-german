@@ -1,0 +1,21 @@
+You are analyzing the structure of a German language textbook.
+Below are the first ~150 characters of each page.
+
+Your task: Identify all chapters/lessons/units in this textbook.
+
+Return a JSON array with the following structure:
+[
+  {
+    "number": 1,
+    "title": "Hallo! Ich bin Anna",
+    "startPage": 5,
+    "endPage": 18,
+    "topics": "Greetings, introductions, the verb 'sein'"
+  }
+]
+
+Rules:
+- Chapters may be called "Kapitel", "Lektion", "Einheit", "Modul", or similar.
+- Ignore the table of contents, preface, appendix, and glossary -- only identify teaching chapters.
+- If you cannot determine exact boundaries, make your best estimate.
+- Return ONLY the JSON array, no other text.

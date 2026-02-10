@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat - German Tutor AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="chat-layout">
+        <header class="chat-header">
+            <div class="chat-header-left">
+                <a href="#" id="backLink" class="btn-icon" title="Back to chapters">&#8592;</a>
+                <div>
+                    <h1>German Tutor AI</h1>
+                    <p id="chapterTitle" class="subtitle"></p>
+                </div>
+            </div>
+        </header>
+
+        <div class="quick-actions">
+            <button class="btn btn-action" data-prompt="What grammar rules and structures are taught in this chapter? Please explain them with examples.">Explain Grammar</button>
+            <button class="btn btn-action" data-prompt="Give me a vocabulary quiz using the words from this chapter. Ask me 5 words one at a time and wait for my answer before moving on.">Vocabulary Quiz</button>
+            <button class="btn btn-action" data-prompt="Let's work through one of the exercises from this chapter. Present it to me and help me solve it step by step.">Practice Exercise</button>
+            <button class="btn btn-action" data-prompt="Give me a brief summary of what this chapter covers and what I should learn from it.">Summarize Chapter</button>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="message assistant">
+                <div class="message-content">
+                    Welcome! I'm your German tutor. Select a quick action above or ask me anything about this chapter.
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <div class="chat-input-wrapper">
+                <textarea id="messageInput" placeholder="Ask a question about the chapter..." rows="1"></textarea>
+                <button id="sendBtn" class="btn btn-primary btn-send">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/chat.js"></script>
+</body>
+</html>

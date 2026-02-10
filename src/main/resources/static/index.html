@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>German Tutor AI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>German Tutor AI</h1>
+            <p class="subtitle">Upload your German textbook and start learning</p>
+        </header>
+
+        <main class="upload-area">
+            <div id="dropZone" class="drop-zone">
+                <div class="drop-zone-content">
+                    <div class="upload-icon">&#128214;</div>
+                    <p>Drag & drop your PDF textbook here</p>
+                    <p class="or-text">or</p>
+                    <label class="file-select-btn">
+                        Choose File
+                        <input type="file" id="fileInput" accept=".pdf" hidden>
+                    </label>
+                </div>
+            </div>
+
+            <div id="selectedFile" class="selected-file" hidden>
+                <span id="fileName"></span>
+                <button id="removeFile" class="btn-icon" title="Remove">&times;</button>
+            </div>
+
+            <button id="uploadBtn" class="btn btn-primary" disabled>Upload & Analyze</button>
+
+            <div id="progress" class="progress-container" hidden>
+                <div class="spinner"></div>
+                <p id="progressText">Uploading and analyzing your textbook...</p>
+            </div>
+
+            <div id="error" class="error-message" hidden></div>
+        </main>
+    </div>
+
+    <script src="js/upload.js"></script>
+</body>
+</html>
